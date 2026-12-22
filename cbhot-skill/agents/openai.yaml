@@ -1,0 +1,4 @@
+interface:
+  display_name: "精酿雷达 CBHOT"
+  short_description: "查询全球精酿啤酒新闻、海外高分酒厂新品、酿造技术与酒吧经营趋势"
+  default_prompt: "使用 $cbhot 总结过去 24 小时最重要的精酿啤酒动态。"
